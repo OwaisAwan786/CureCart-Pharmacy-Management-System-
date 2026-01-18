@@ -7,7 +7,7 @@ import java.sql.*;
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
 
-public class BillingPage extends JFrame {
+public class BillingPage extends JFrame  {
 
     // Logged-in user id (comes from Login.java)
     private final int loginId;
