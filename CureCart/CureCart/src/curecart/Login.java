@@ -7,7 +7,7 @@ import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
 
-public class Login extends JFrame {
+public class Login extends JFrame{
 
     private JTextField jTextField1;
     private JPasswordField jPasswordField1;
